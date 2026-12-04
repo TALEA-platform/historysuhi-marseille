@@ -4,7 +4,7 @@ export const statisticalAreas = [
     "code": "13214",
     "name": "LES ARNAVAUX",
     "quartiere": "Marseille 14e Arrondissement",
-    "uhei": 2.2,
+    "uhei": 2.21,
     "lst": 47.2,
     "anomaly": 3.12,
     "hotspotPercent": 95.2,
@@ -15,7 +15,7 @@ export const statisticalAreas = [
     "code": "13201",
     "name": "NOAILLES",
     "quartiere": "Marseille 1er Arrondissement",
-    "uhei": 2.18,
+    "uhei": 2.19,
     "lst": 43.9,
     "anomaly": 3.02,
     "hotspotPercent": 100,
@@ -26,11 +26,33 @@ export const statisticalAreas = [
     "code": "13215",
     "name": "LES CROTTES",
     "quartiere": "Marseille 15e Arrondissement",
-    "uhei": 2.18,
+    "uhei": 2.19,
     "lst": 45.7,
     "anomaly": 2.16,
     "hotspotPercent": 81,
     "persistenceMean": 2.5
+  },
+  {
+    "id": "quart-saint-charles",
+    "code": "13201",
+    "name": "SAINT CHARLES",
+    "quartiere": "Marseille 1er Arrondissement",
+    "uhei": 2.18,
+    "lst": 45.2,
+    "anomaly": 2.86,
+    "hotspotPercent": 99.4,
+    "persistenceMean": 3
+  },
+  {
+    "id": "quart-baille",
+    "code": "13205",
+    "name": "BAILLE",
+    "quartiere": "Marseille 5e Arrondissement",
+    "uhei": 2.18,
+    "lst": 46.1,
+    "anomaly": 3.56,
+    "hotspotPercent": 100,
+    "persistenceMean": 3
   },
   {
     "id": "quart-opera",
@@ -42,28 +64,6 @@ export const statisticalAreas = [
     "anomaly": 2.48,
     "hotspotPercent": 86.6,
     "persistenceMean": 2.6
-  },
-  {
-    "id": "quart-saint-charles",
-    "code": "13201",
-    "name": "SAINT CHARLES",
-    "quartiere": "Marseille 1er Arrondissement",
-    "uhei": 2.17,
-    "lst": 45.2,
-    "anomaly": 2.86,
-    "hotspotPercent": 99.4,
-    "persistenceMean": 3
-  },
-  {
-    "id": "quart-baille",
-    "code": "13205",
-    "name": "BAILLE",
-    "quartiere": "Marseille 5e Arrondissement",
-    "uhei": 2.17,
-    "lst": 46.1,
-    "anomaly": 3.56,
-    "hotspotPercent": 100,
-    "persistenceMean": 3
   },
   {
     "id": "quart-la-conception",
@@ -81,11 +81,22 @@ export const statisticalAreas = [
     "code": "13201",
     "name": "BELSUNCE",
     "quartiere": "Marseille 1er Arrondissement",
-    "uhei": 2.15,
+    "uhei": 2.16,
     "lst": 44.1,
     "anomaly": 3.15,
     "hotspotPercent": 100,
     "persistenceMean": 2.7
+  },
+  {
+    "id": "quart-grands-carmes",
+    "code": "13202",
+    "name": "GRANDS CARMES",
+    "quartiere": "Marseille 2e Arrondissement",
+    "uhei": 2.15,
+    "lst": 43.8,
+    "anomaly": 2.75,
+    "hotspotPercent": 100,
+    "persistenceMean": 3
   },
   {
     "id": "quart-castellane",
@@ -99,13 +110,24 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-grands-carmes",
-    "code": "13202",
-    "name": "GRANDS CARMES",
-    "quartiere": "Marseille 2e Arrondissement",
+    "id": "quart-pont-de-vivaux",
+    "code": "13210",
+    "name": "PONT DE VIVAUX",
+    "quartiere": "Marseille 10e Arrondissement",
+    "uhei": 2.15,
+    "lst": 46.9,
+    "anomaly": 3.75,
+    "hotspotPercent": 100,
+    "persistenceMean": 3
+  },
+  {
+    "id": "quart-saint-lazare",
+    "code": "13203",
+    "name": "SAINT LAZARE",
+    "quartiere": "Marseille 3e Arrondissement",
     "uhei": 2.14,
-    "lst": 43.8,
-    "anomaly": 2.75,
+    "lst": 44.5,
+    "anomaly": 2.93,
     "hotspotPercent": 100,
     "persistenceMean": 3
   },
@@ -132,17 +154,6 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-pont-de-vivaux",
-    "code": "13210",
-    "name": "PONT DE VIVAUX",
-    "quartiere": "Marseille 10e Arrondissement",
-    "uhei": 2.14,
-    "lst": 46.9,
-    "anomaly": 3.75,
-    "hotspotPercent": 100,
-    "persistenceMean": 3
-  },
-  {
     "id": "quart-le-canet",
     "code": "13214",
     "name": "LE CANET",
@@ -154,15 +165,37 @@ export const statisticalAreas = [
     "persistenceMean": 3.3
   },
   {
-    "id": "quart-saint-lazare",
-    "code": "13203",
-    "name": "SAINT LAZARE",
-    "quartiere": "Marseille 3e Arrondissement",
+    "id": "quart-chapitre",
+    "code": "13201",
+    "name": "CHAPITRE",
+    "quartiere": "Marseille 1er Arrondissement",
+    "uhei": 2.13,
+    "lst": 44.1,
+    "anomaly": 3.12,
+    "hotspotPercent": 100,
+    "persistenceMean": 2.6
+  },
+  {
+    "id": "quart-saint-pierre",
+    "code": "13205",
+    "name": "SAINT PIERRE",
+    "quartiere": "Marseille 5e Arrondissement",
+    "uhei": 2.13,
+    "lst": 45.6,
+    "anomaly": 3.25,
+    "hotspotPercent": 96.8,
+    "persistenceMean": 3
+  },
+  {
+    "id": "quart-notre-dame-du-mont",
+    "code": "13206",
+    "name": "NOTRE DAME DU MONT",
+    "quartiere": "Marseille 6e Arrondissement",
     "uhei": 2.13,
     "lst": 44.5,
-    "anomaly": 2.93,
+    "anomaly": 3.25,
     "hotspotPercent": 100,
-    "persistenceMean": 3
+    "persistenceMean": 2.9
   },
   {
     "id": "quart-prefecture",
@@ -176,15 +209,15 @@ export const statisticalAreas = [
     "persistenceMean": 2.4
   },
   {
-    "id": "quart-chapitre",
-    "code": "13201",
-    "name": "CHAPITRE",
-    "quartiere": "Marseille 1er Arrondissement",
+    "id": "quart-hotel-de-ville",
+    "code": "13202",
+    "name": "HOTEL DE VILLE",
+    "quartiere": "Marseille 2e Arrondissement",
     "uhei": 2.12,
-    "lst": 44.1,
-    "anomaly": 3.12,
-    "hotspotPercent": 100,
-    "persistenceMean": 2.6
+    "lst": 43.1,
+    "anomaly": 2.72,
+    "hotspotPercent": 91.1,
+    "persistenceMean": 3
   },
   {
     "id": "quart-belle-de-mai",
@@ -209,14 +242,14 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-saint-pierre",
+    "id": "quart-le-camas",
     "code": "13205",
-    "name": "SAINT PIERRE",
+    "name": "LE CAMAS",
     "quartiere": "Marseille 5e Arrondissement",
     "uhei": 2.12,
-    "lst": 45.6,
-    "anomaly": 3.25,
-    "hotspotPercent": 96.8,
+    "lst": 45,
+    "anomaly": 3.37,
+    "hotspotPercent": 100,
     "persistenceMean": 3
   },
   {
@@ -231,15 +264,26 @@ export const statisticalAreas = [
     "persistenceMean": 2.9
   },
   {
-    "id": "quart-notre-dame-du-mont",
-    "code": "13206",
-    "name": "NOTRE DAME DU MONT",
-    "quartiere": "Marseille 6e Arrondissement",
+    "id": "quart-le-rouet",
+    "code": "13208",
+    "name": "LE ROUET",
+    "quartiere": "Marseille 8e Arrondissement",
     "uhei": 2.12,
-    "lst": 44.5,
-    "anomaly": 3.25,
+    "lst": 44.6,
+    "anomaly": 3.52,
+    "hotspotPercent": 98.9,
+    "persistenceMean": 3
+  },
+  {
+    "id": "quart-menpenti",
+    "code": "13210",
+    "name": "MENPENTI",
+    "quartiere": "Marseille 10e Arrondissement",
+    "uhei": 2.12,
+    "lst": 45.7,
+    "anomaly": 3.66,
     "hotspotPercent": 100,
-    "persistenceMean": 2.9
+    "persistenceMean": 3
   },
   {
     "id": "quart-malpasse",
@@ -264,48 +308,26 @@ export const statisticalAreas = [
     "persistenceMean": 2.8
   },
   {
-    "id": "quart-hotel-de-ville",
-    "code": "13202",
-    "name": "HOTEL DE VILLE",
-    "quartiere": "Marseille 2e Arrondissement",
+    "id": "quart-saint-jean-du-desert",
+    "code": "13212",
+    "name": "SAINT JEAN DU DESERT",
+    "quartiere": "Marseille 12e Arrondissement",
     "uhei": 2.11,
-    "lst": 43.1,
-    "anomaly": 2.72,
-    "hotspotPercent": 91.1,
-    "persistenceMean": 3
-  },
-  {
-    "id": "quart-le-camas",
-    "code": "13205",
-    "name": "LE CAMAS",
-    "quartiere": "Marseille 5e Arrondissement",
-    "uhei": 2.11,
-    "lst": 45,
-    "anomaly": 3.37,
+    "lst": 46.5,
+    "anomaly": 3.6,
     "hotspotPercent": 100,
-    "persistenceMean": 3
+    "persistenceMean": 3.3
   },
   {
-    "id": "quart-le-rouet",
-    "code": "13208",
-    "name": "LE ROUET",
-    "quartiere": "Marseille 8e Arrondissement",
+    "id": "quart-bon-secours",
+    "code": "13214",
+    "name": "BON SECOURS",
+    "quartiere": "Marseille 14e Arrondissement",
     "uhei": 2.11,
-    "lst": 44.6,
-    "anomaly": 3.52,
-    "hotspotPercent": 98.9,
-    "persistenceMean": 3
-  },
-  {
-    "id": "quart-menpenti",
-    "code": "13210",
-    "name": "MENPENTI",
-    "quartiere": "Marseille 10e Arrondissement",
-    "uhei": 2.11,
-    "lst": 45.7,
-    "anomaly": 3.66,
-    "hotspotPercent": 100,
-    "persistenceMean": 3
+    "lst": 45.4,
+    "anomaly": 3.16,
+    "hotspotPercent": 99.8,
+    "persistenceMean": 3.5
   },
   {
     "id": "quart-saint-andre",
@@ -319,28 +341,6 @@ export const statisticalAreas = [
     "persistenceMean": 3.2
   },
   {
-    "id": "quart-saint-jean-du-desert",
-    "code": "13212",
-    "name": "SAINT JEAN DU DESERT",
-    "quartiere": "Marseille 12e Arrondissement",
-    "uhei": 2.1,
-    "lst": 46.5,
-    "anomaly": 3.6,
-    "hotspotPercent": 100,
-    "persistenceMean": 3.3
-  },
-  {
-    "id": "quart-bon-secours",
-    "code": "13214",
-    "name": "BON SECOURS",
-    "quartiere": "Marseille 14e Arrondissement",
-    "uhei": 2.1,
-    "lst": 45.4,
-    "anomaly": 3.16,
-    "hotspotPercent": 99.8,
-    "persistenceMean": 3.5
-  },
-  {
     "id": "quart-thiers",
     "code": "13201",
     "name": "THIERS",
@@ -350,6 +350,17 @@ export const statisticalAreas = [
     "anomaly": 3.11,
     "hotspotPercent": 100,
     "persistenceMean": 2.8
+  },
+  {
+    "id": "quart-la-vilette",
+    "code": "13203",
+    "name": "LA VILETTE",
+    "quartiere": "Marseille 3e Arrondissement",
+    "uhei": 2.09,
+    "lst": 43.7,
+    "anomaly": 2.65,
+    "hotspotPercent": 96,
+    "persistenceMean": 2.9
   },
   {
     "id": "quart-la-joliette",
@@ -363,17 +374,6 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-la-vilette",
-    "code": "13203",
-    "name": "LA VILETTE",
-    "quartiere": "Marseille 3e Arrondissement",
-    "uhei": 2.08,
-    "lst": 43.7,
-    "anomaly": 2.65,
-    "hotspotPercent": 96,
-    "persistenceMean": 2.9
-  },
-  {
     "id": "quart-chutes-lavie",
     "code": "13204",
     "name": "CHUTES LAVIE",
@@ -383,6 +383,17 @@ export const statisticalAreas = [
     "anomaly": 3.31,
     "hotspotPercent": 100,
     "persistenceMean": 3.1
+  },
+  {
+    "id": "quart-palais-de-justice",
+    "code": "13206",
+    "name": "PALAIS DE JUSTICE",
+    "quartiere": "Marseille 6e Arrondissement",
+    "uhei": 2.07,
+    "lst": 42.9,
+    "anomaly": 2.77,
+    "hotspotPercent": 100,
+    "persistenceMean": 2.8
   },
   {
     "id": "quart-la-delorme",
@@ -396,15 +407,15 @@ export const statisticalAreas = [
     "persistenceMean": 3.6
   },
   {
-    "id": "quart-palais-de-justice",
-    "code": "13206",
-    "name": "PALAIS DE JUSTICE",
-    "quartiere": "Marseille 6e Arrondissement",
+    "id": "quart-la-cabucelle",
+    "code": "13215",
+    "name": "LA CABUCELLE",
+    "quartiere": "Marseille 15e Arrondissement",
     "uhei": 2.06,
-    "lst": 42.9,
-    "anomaly": 2.77,
-    "hotspotPercent": 100,
-    "persistenceMean": 2.8
+    "lst": 44.6,
+    "anomaly": 2.74,
+    "hotspotPercent": 98.2,
+    "persistenceMean": 3.2
   },
   {
     "id": "quart-cinq-avenues",
@@ -429,17 +440,6 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-la-cabucelle",
-    "code": "13215",
-    "name": "LA CABUCELLE",
-    "quartiere": "Marseille 15e Arrondissement",
-    "uhei": 2.05,
-    "lst": 44.6,
-    "anomaly": 2.74,
-    "hotspotPercent": 98.2,
-    "persistenceMean": 3.2
-  },
-  {
     "id": "quart-saint-louis",
     "code": "13215",
     "name": "SAINT LOUIS",
@@ -449,6 +449,17 @@ export const statisticalAreas = [
     "anomaly": 2.64,
     "hotspotPercent": 92.4,
     "persistenceMean": 3.3
+  },
+  {
+    "id": "quart-vauban",
+    "code": "13206",
+    "name": "VAUBAN",
+    "quartiere": "Marseille 6e Arrondissement",
+    "uhei": 2.04,
+    "lst": 43,
+    "anomaly": 3.04,
+    "hotspotPercent": 100,
+    "persistenceMean": 2.6
   },
   {
     "id": "quart-la-timone",
@@ -462,22 +473,11 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-vauban",
-    "code": "13206",
-    "name": "VAUBAN",
-    "quartiere": "Marseille 6e Arrondissement",
-    "uhei": 2.03,
-    "lst": 43,
-    "anomaly": 3.04,
-    "hotspotPercent": 100,
-    "persistenceMean": 2.6
-  },
-  {
     "id": "quart-la-blancarde",
     "code": "13204",
     "name": "LA BLANCARDE",
     "quartiere": "Marseille 4e Arrondissement",
-    "uhei": 2.02,
+    "uhei": 2.03,
     "lst": 44.3,
     "anomaly": 3.48,
     "hotspotPercent": 100,
@@ -488,11 +488,22 @@ export const statisticalAreas = [
     "code": "13211",
     "name": "LA POMME",
     "quartiere": "Marseille 11e Arrondissement",
-    "uhei": 2.02,
+    "uhei": 2.03,
     "lst": 45.1,
     "anomaly": 3.63,
     "hotspotPercent": 100,
     "persistenceMean": 3.3
+  },
+  {
+    "id": "quart-saint-lambert",
+    "code": "13207",
+    "name": "SAINT LAMBERT",
+    "quartiere": "Marseille 7e Arrondissement",
+    "uhei": 2.02,
+    "lst": 42.5,
+    "anomaly": 3.1,
+    "hotspotPercent": 99.8,
+    "persistenceMean": 3
   },
   {
     "id": "quart-saint-henri",
@@ -506,17 +517,6 @@ export const statisticalAreas = [
     "persistenceMean": 3.2
   },
   {
-    "id": "quart-saint-lambert",
-    "code": "13207",
-    "name": "SAINT LAMBERT",
-    "quartiere": "Marseille 7e Arrondissement",
-    "uhei": 2.01,
-    "lst": 42.5,
-    "anomaly": 3.1,
-    "hotspotPercent": 99.8,
-    "persistenceMean": 3
-  },
-  {
     "id": "quart-la-rose",
     "code": "13213",
     "name": "LA ROSE",
@@ -526,6 +526,17 @@ export const statisticalAreas = [
     "anomaly": 4,
     "hotspotPercent": 100,
     "persistenceMean": 3.1
+  },
+  {
+    "id": "quart-saint-jerome",
+    "code": "13213",
+    "name": "SAINT JEROME",
+    "quartiere": "Marseille 13e Arrondissement",
+    "uhei": 2.01,
+    "lst": 45,
+    "anomaly": 3.68,
+    "hotspotPercent": 99.9,
+    "persistenceMean": 3
   },
   {
     "id": "quart-saint-just",
@@ -561,17 +572,6 @@ export const statisticalAreas = [
     "persistenceMean": 3.1
   },
   {
-    "id": "quart-saint-jerome",
-    "code": "13213",
-    "name": "SAINT JEROME",
-    "quartiere": "Marseille 13e Arrondissement",
-    "uhei": 2,
-    "lst": 45,
-    "anomaly": 3.68,
-    "hotspotPercent": 99.9,
-    "persistenceMean": 3
-  },
-  {
     "id": "quart-la-calade",
     "code": "13215",
     "name": "LA CALADE",
@@ -581,6 +581,17 @@ export const statisticalAreas = [
     "anomaly": 2.43,
     "hotspotPercent": 85.1,
     "persistenceMean": 3.2
+  },
+  {
+    "id": "quart-la-viste",
+    "code": "13215",
+    "name": "LA VISTE",
+    "quartiere": "Marseille 15e Arrondissement",
+    "uhei": 2,
+    "lst": 44,
+    "anomaly": 2.8,
+    "hotspotPercent": 88.7,
+    "persistenceMean": 3.4
   },
   {
     "id": "quart-chateau-gombert",
@@ -594,15 +605,15 @@ export const statisticalAreas = [
     "persistenceMean": 2.8
   },
   {
-    "id": "quart-la-viste",
-    "code": "13215",
-    "name": "LA VISTE",
-    "quartiere": "Marseille 15e Arrondissement",
-    "uhei": 1.99,
-    "lst": 44,
-    "anomaly": 2.8,
-    "hotspotPercent": 88.7,
-    "persistenceMean": 3.4
+    "id": "quart-le-pharo",
+    "code": "13207",
+    "name": "LE PHARO",
+    "quartiere": "Marseille 7e Arrondissement",
+    "uhei": 1.98,
+    "lst": 40.8,
+    "anomaly": 2.62,
+    "hotspotPercent": 94.5,
+    "persistenceMean": 3
   },
   {
     "id": "quart-la-croix-rouge",
@@ -627,15 +638,15 @@ export const statisticalAreas = [
     "persistenceMean": 3
   },
   {
-    "id": "quart-le-pharo",
-    "code": "13207",
-    "name": "LE PHARO",
-    "quartiere": "Marseille 7e Arrondissement",
+    "id": "quart-notre-dame-limite",
+    "code": "13215",
+    "name": "NOTRE DAME LIMITE",
+    "quartiere": "Marseille 15e Arrondissement",
     "uhei": 1.97,
-    "lst": 40.8,
-    "anomaly": 2.62,
-    "hotspotPercent": 94.5,
-    "persistenceMean": 3
+    "lst": 43.2,
+    "anomaly": 3.61,
+    "hotspotPercent": 99.5,
+    "persistenceMean": 2.8
   },
   {
     "id": "quart-saint-mitre",
@@ -657,17 +668,6 @@ export const statisticalAreas = [
     "lst": 44.8,
     "anomaly": 3.81,
     "hotspotPercent": 99.6,
-    "persistenceMean": 2.8
-  },
-  {
-    "id": "quart-notre-dame-limite",
-    "code": "13215",
-    "name": "NOTRE DAME LIMITE",
-    "quartiere": "Marseille 15e Arrondissement",
-    "uhei": 1.96,
-    "lst": 43.2,
-    "anomaly": 3.61,
-    "hotspotPercent": 99.5,
     "persistenceMean": 2.8
   },
   {
@@ -737,17 +737,6 @@ export const statisticalAreas = [
     "persistenceMean": 3.2
   },
   {
-    "id": "quart-les-caillols",
-    "code": "13212",
-    "name": "LES CAILLOLS",
-    "quartiere": "Marseille 12e Arrondissement",
-    "uhei": 1.93,
-    "lst": 44.6,
-    "anomaly": 3.87,
-    "hotspotPercent": 100,
-    "persistenceMean": 3.6
-  },
-  {
     "id": "quart-la-fourragere",
     "code": "13212",
     "name": "LA FOURRAGERE",
@@ -759,6 +748,28 @@ export const statisticalAreas = [
     "persistenceMean": 3.5
   },
   {
+    "id": "quart-verduron",
+    "code": "13215",
+    "name": "VERDURON",
+    "quartiere": "Marseille 15e Arrondissement",
+    "uhei": 1.93,
+    "lst": 43.2,
+    "anomaly": 3.77,
+    "hotspotPercent": 100,
+    "persistenceMean": 3
+  },
+  {
+    "id": "quart-les-caillols",
+    "code": "13212",
+    "name": "LES CAILLOLS",
+    "quartiere": "Marseille 12e Arrondissement",
+    "uhei": 1.92,
+    "lst": 44.6,
+    "anomaly": 3.87,
+    "hotspotPercent": 100,
+    "persistenceMean": 3.6
+  },
+  {
     "id": "quart-saint-antoine",
     "code": "13215",
     "name": "SAINT ANTOINE",
@@ -768,17 +779,6 @@ export const statisticalAreas = [
     "anomaly": 3.32,
     "hotspotPercent": 99.8,
     "persistenceMean": 2.9
-  },
-  {
-    "id": "quart-verduron",
-    "code": "13215",
-    "name": "VERDURON",
-    "quartiere": "Marseille 15e Arrondissement",
-    "uhei": 1.92,
-    "lst": 43.2,
-    "anomaly": 3.77,
-    "hotspotPercent": 100,
-    "persistenceMean": 3
   },
   {
     "id": "quart-bonneveine",
@@ -858,6 +858,17 @@ export const statisticalAreas = [
     "persistenceMean": 3.4
   },
   {
+    "id": "quart-endoume",
+    "code": "13207",
+    "name": "ENDOUME",
+    "quartiere": "Marseille 7e Arrondissement",
+    "uhei": 1.87,
+    "lst": 39,
+    "anomaly": 3.02,
+    "hotspotPercent": 99.9,
+    "persistenceMean": 2.9
+  },
+  {
     "id": "quart-la-plage",
     "code": "13208",
     "name": "LA PLAGE",
@@ -867,17 +878,6 @@ export const statisticalAreas = [
     "anomaly": 3.25,
     "hotspotPercent": 94.1,
     "persistenceMean": 3
-  },
-  {
-    "id": "quart-les-trois-lucs",
-    "code": "13212",
-    "name": "LES TROIS LUCS",
-    "quartiere": "Marseille 12e Arrondissement",
-    "uhei": 1.87,
-    "lst": 43.3,
-    "anomaly": 4.11,
-    "hotspotPercent": 98.7,
-    "persistenceMean": 3.6
   },
   {
     "id": "quart-le-merlan",
@@ -902,17 +902,6 @@ export const statisticalAreas = [
     "persistenceMean": 3.2
   },
   {
-    "id": "quart-endoume",
-    "code": "13207",
-    "name": "ENDOUME",
-    "quartiere": "Marseille 7e Arrondissement",
-    "uhei": 1.86,
-    "lst": 39,
-    "anomaly": 3.02,
-    "hotspotPercent": 99.9,
-    "persistenceMean": 2.9
-  },
-  {
     "id": "quart-saint-tronc",
     "code": "13210",
     "name": "SAINT TRONC",
@@ -922,6 +911,17 @@ export const statisticalAreas = [
     "anomaly": 3.53,
     "hotspotPercent": 99.8,
     "persistenceMean": 3.2
+  },
+  {
+    "id": "quart-les-trois-lucs",
+    "code": "13212",
+    "name": "LES TROIS LUCS",
+    "quartiere": "Marseille 12e Arrondissement",
+    "uhei": 1.86,
+    "lst": 43.3,
+    "anomaly": 4.11,
+    "hotspotPercent": 98.7,
+    "persistenceMean": 3.6
   },
   {
     "id": "quart-les-riaux",
@@ -983,7 +983,7 @@ export const statisticalAreas = [
     "code": "13211",
     "name": "LES CAMOINS",
     "quartiere": "Marseille 11e Arrondissement",
-    "uhei": 1.83,
+    "uhei": 1.82,
     "lst": 42.4,
     "anomaly": 3.89,
     "hotspotPercent": 100,
@@ -1067,17 +1067,6 @@ export const statisticalAreas = [
     "persistenceMean": 2.9
   },
   {
-    "id": "quart-palama",
-    "code": "13213",
-    "name": "PALAMA",
-    "quartiere": "Marseille 13e Arrondissement",
-    "uhei": 1.79,
-    "lst": 42.2,
-    "anomaly": 3.75,
-    "hotspotPercent": 100,
-    "persistenceMean": 2.8
-  },
-  {
     "id": "quart-les-aygalades",
     "code": "13215",
     "name": "LES AYGALADES",
@@ -1089,15 +1078,15 @@ export const statisticalAreas = [
     "persistenceMean": 2.8
   },
   {
-    "id": "quart-eoures",
-    "code": "13211",
-    "name": "EOURES",
-    "quartiere": "Marseille 11e Arrondissement",
-    "uhei": 1.77,
-    "lst": 41.6,
-    "anomaly": 4.12,
+    "id": "quart-palama",
+    "code": "13213",
+    "name": "PALAMA",
+    "quartiere": "Marseille 13e Arrondissement",
+    "uhei": 1.78,
+    "lst": 42.2,
+    "anomaly": 3.75,
     "hotspotPercent": 100,
-    "persistenceMean": 3.9
+    "persistenceMean": 2.8
   },
   {
     "id": "quart-carpiagne",
@@ -1120,6 +1109,17 @@ export const statisticalAreas = [
     "anomaly": 3.27,
     "hotspotPercent": 95.3,
     "persistenceMean": 2.7
+  },
+  {
+    "id": "quart-eoures",
+    "code": "13211",
+    "name": "EOURES",
+    "quartiere": "Marseille 11e Arrondissement",
+    "uhei": 1.76,
+    "lst": 41.6,
+    "anomaly": 4.12,
+    "hotspotPercent": 100,
+    "persistenceMean": 3.9
   },
   {
     "id": "quart-la-treille",

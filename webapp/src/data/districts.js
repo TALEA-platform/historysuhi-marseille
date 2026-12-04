@@ -2,7 +2,7 @@ export const districts = [
   {
     "id": "marseille-1er-arrondissement",
     "name": "Marseille 1er Arrondissement",
-    "uhei": 2.15,
+    "uhei": 2.16,
     "lst": 44.3,
     "anomaly": 2.96,
     "hotspotPercent": 98.3,
@@ -11,7 +11,7 @@ export const districts = [
   {
     "id": "marseille-2e-arrondissement",
     "name": "Marseille 2e Arrondissement",
-    "uhei": 2.1,
+    "uhei": 2.11,
     "lst": 41.8,
     "anomaly": 2.45,
     "hotspotPercent": 82.8,
@@ -20,7 +20,7 @@ export const districts = [
   {
     "id": "marseille-3e-arrondissement",
     "name": "Marseille 3e Arrondissement",
-    "uhei": 2.12,
+    "uhei": 2.13,
     "lst": 44.8,
     "anomaly": 2.87,
     "hotspotPercent": 97.7,
@@ -29,7 +29,7 @@ export const districts = [
   {
     "id": "marseille-4e-arrondissement",
     "name": "Marseille 4e Arrondissement",
-    "uhei": 2.06,
+    "uhei": 2.07,
     "lst": 44.6,
     "anomaly": 3.38,
     "hotspotPercent": 100,
@@ -38,7 +38,7 @@ export const districts = [
   {
     "id": "marseille-5e-arrondissement",
     "name": "Marseille 5e Arrondissement",
-    "uhei": 2.14,
+    "uhei": 2.15,
     "lst": 45.6,
     "anomaly": 3.41,
     "hotspotPercent": 99.3,
@@ -47,7 +47,7 @@ export const districts = [
   {
     "id": "marseille-6e-arrondissement",
     "name": "Marseille 6e Arrondissement",
-    "uhei": 2.09,
+    "uhei": 2.1,
     "lst": 43.7,
     "anomaly": 3.08,
     "hotspotPercent": 100,
@@ -110,7 +110,7 @@ export const districts = [
   {
     "id": "marseille-13e-arrondissement",
     "name": "Marseille 13e Arrondissement",
-    "uhei": 1.91,
+    "uhei": 1.9,
     "lst": 43.9,
     "anomaly": 3.89,
     "hotspotPercent": 99.6,
