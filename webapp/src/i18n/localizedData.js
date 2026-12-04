@@ -487,6 +487,7 @@ const frenchLayerOverrides = {
         "Les années ne sont pas comparées directement ici : chaque année est recalibrée sur sa propre moyenne urbaine.",
         "Une zone peut apparaître rouge même pendant une année non extrême si sa température est supérieure au reste de la ville cette année-là.",
         "Elle aide à comprendre les différences entre arrondissements, quartiers et secteurs urbains au sein d'une même année.",
+        "Les zones hachurées signalent une donnée non disponible : le satellite n'a pas collecté d'observations estivales valides à cet endroit pour l'année sélectionnée.",
       ],
       valueInfo:
         "Quand les valeurs sont activées, le nombre n'est pas une température. C'est un **écart standardisé** : 0 signifie proche de la moyenne annuelle de la ville, les valeurs positives indiquent une température au-dessus de la moyenne, les valeurs négatives au-dessous.",
@@ -530,7 +531,7 @@ const frenchLayerOverrides = {
     },
     persistenceTemporal: {
       title: "Zones souvent anormales",
-      subtitle: "Lieux qui dépassent leur comportement habituel plusieurs années",
+      subtitle: "Zones qui, au cours de plusieurs années, ont chauffé au-delà de leur comportement habituel",
       description:
         "Cette carte montre combien de fois une zone a été **anormale par rapport à sa propre histoire**. Elle ne cherche pas les lieux toujours chauds, mais ceux qui deviennent parfois plus chauds que d'habitude.",
       explanation:
@@ -627,6 +628,7 @@ const frenchLayerOverrides = {
         "Indique dans quelle mesure les surfaces réfléchissent la lumière solaire au lieu de l'absorber sous forme de chaleur. Les surfaces sombres accumulent davantage de chaleur ; les surfaces plus réfléchissantes peuvent aider à la réduire.",
       explanation:
         "L'échelle utilise des quantiles, car l'albédo varie peu à Marseille : de petites différences peuvent néanmoins aider à lire toitures, sols minéraux et matériaux urbains.",
+      legendTitle: "Albédo",
       legend: ["absorbant", "intermédiaire", "réfléchissant"],
     },
     hvi: {
